@@ -677,6 +677,457 @@ export const keywords = [
     tip: "In a deck built around it, cascade is extremely powerful — pair high-cost cascade cards with specific lower-cost spells you want to hit.",
   },
 
+  // ── EVASION (continued) ───────────────────────────────────────────────────
+  {
+    name: "Horsemanship",
+    category: "Evasion",
+    type: "Keyword Ability",
+    reminder:
+      "This creature can't be blocked except by creatures with horsemanship.",
+    description:
+      "Horsemanship works exactly like flying, except for horses instead of the sky. A creature with horsemanship can only be blocked by another creature with horsemanship. It appears almost exclusively on cards from Portal: Three Kingdoms (1999), a set based on the historical Chinese novel Romance of the Three Kingdoms.",
+    tip: "Because so few creatures have horsemanship, a creature with it is often completely unblockable in practice. If you see it in older casual play, treat it like flying.",
+  },
+  {
+    name: "Landwalk",
+    category: "Evasion",
+    type: "Keyword Ability",
+    reminder:
+      "Islandwalk / Swampwalk / etc.: This creature can't be blocked as long as the defending player controls a [land type].",
+    description:
+      "Landwalk abilities — Islandwalk, Swampwalk, Forestwalk, Mountainwalk, Plainswalk — make a creature unblockable if the defending player controls that type of land. Islandwalk means the creature is unblockable if your opponent controls any Island. These abilities are most common on older cards and are no longer printed in Standard sets.",
+    tip: "Landwalk is situational — it's useless against the wrong deck but completely unblockable against the right one. In multi-format games, assume your opponent might have the relevant land.",
+  },
+  {
+    name: "Skulk",
+    category: "Evasion",
+    type: "Keyword Ability",
+    reminder:
+      "This creature can't be blocked by creatures with greater power.",
+    description:
+      "A creature with skulk sneaks through — it can only be blocked by creatures with equal or lesser power. If you have a 1/1 with skulk, your opponent can't block it with their 3/3. Great on small, cheap creatures that carry strong abilities.",
+    tip: "Skulk pairs perfectly with pump spells or equipment on the attacker — if you boost it mid-combat after blockers are declared, the power increase doesn't un-block it.",
+  },
+
+  // ── COMBAT BONUSES (continued) ────────────────────────────────────────────
+  {
+    name: "Exalted",
+    category: "Combat Bonuses",
+    type: "Keyword Ability",
+    reminder:
+      "Whenever a creature you control attacks alone, it gets +1/+1 until end of turn.",
+    description:
+      "Exalted triggers each time you attack with exactly one creature. If multiple creatures have exalted, all of them trigger — so a lone attacker with three exalted permanents on your side gets +3/+3. The key is the creature must attack alone; attacking with multiple creatures turns off the bonus for that combat.",
+    tip: "Exalted rewards a 'one big attacker' strategy. Use vigilance or a second exalted creature without attacking it to keep triggering the bonus.",
+  },
+  {
+    name: "Myriad",
+    category: "Combat Bonuses",
+    type: "Keyword Ability",
+    reminder:
+      "Whenever this creature attacks, for each other opponent, create a token that's a copy of this creature attacking that player or a planeswalker they control. Exile the tokens at end of combat.",
+    description:
+      "Myriad is a Commander-focused ability. When a creature with myriad attacks one player, token copies of it appear attacking each other opponent simultaneously. All those tokens deal damage at once, then vanish at end of combat. It's a way to apply pressure to everyone at the table with one swing.",
+    tip: "Myriad is especially devastating in Commander with triggered abilities — if the creature has 'deals combat damage: draw a card,' each token triggers that separately.",
+  },
+  {
+    name: "Bushido",
+    category: "Combat Bonuses",
+    type: "Keyword Ability",
+    reminder:
+      "Bushido N: Whenever this creature blocks or becomes blocked, it gets +N/+N until end of turn.",
+    description:
+      "Bushido (the way of the warrior) gives a creature a temporary power and toughness boost whenever it's involved in combat — either blocking or being blocked. Bushido 2 means the creature gets +2/+2. Mostly found on Samurai creatures from the original Kamigawa block (2004–2005).",
+    tip: "Bushido stacks with multiple sources — a creature with Bushido 1 blocking a creature with Bushido 2 both get their respective bonuses.",
+  },
+  {
+    name: "Rampage",
+    category: "Combat Bonuses",
+    type: "Keyword Ability",
+    reminder:
+      "Rampage N: Whenever this creature becomes blocked, it gets +N/+N until end of turn for each creature blocking it beyond the first.",
+    description:
+      "Rampage rewards being gang-blocked. For each blocker beyond the first assigned to this creature, it gets +N/+N until end of turn. A creature with Rampage 2 blocked by three creatures gets +4/+4 (two extra blockers × 2). Older ability from early Magic sets.",
+    tip: "Rampage discourages opponents from double-blocking, which can actually make your creature more evasive in practice.",
+  },
+
+  // ── PROTECTION (continued) ────────────────────────────────────────────────
+  {
+    name: "Totem Armor",
+    category: "Protection",
+    type: "Keyword Ability",
+    reminder:
+      "If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.",
+    description:
+      "Totem armor is found on Aura enchantments. If the creature it's enchanting would be destroyed, the Aura is destroyed instead and all damage is removed from the creature. This makes the enchanted creature very hard to remove — opponents need multiple removal spells or exile effects to deal with it.",
+    tip: "Totem armor only protects against 'destroy' effects, not exile. Stack multiple totem armor Auras for multiple layers of protection.",
+  },
+
+  // ── SPEED & TIMING (continued) ────────────────────────────────────────────
+  {
+    name: "Ninjutsu",
+    category: "Speed & Timing",
+    type: "Keyword Ability",
+    reminder:
+      "Ninjutsu [cost]: Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.",
+    description:
+      "Ninjutsu lets you swap a Ninja card from your hand with one of your unblocked attackers at instant speed — after blockers are declared. You return the unblocked creature to your hand and the Ninja enters the battlefield already tapped and attacking, sneaking through unblocked. The ninja then deals combat damage to the player.",
+    tip: "The creature returned to hand can be recast next turn, so you don't actually lose it. Ninjutsu creatures frequently have 'when this deals combat damage to a player' payoffs.",
+  },
+  {
+    name: "Dash",
+    category: "Speed & Timing",
+    type: "Keyword Ability",
+    reminder:
+      "Dash [cost]: You may cast this spell for its dash cost. If you do, it gains haste, and you return it to its owner's hand at the beginning of the next end step.",
+    description:
+      "Dash lets you cast a creature cheaply for a hit-and-run attack. It enters with haste so it can attack immediately, then bounces back to your hand at the start of the end step. You get the attack, then get the creature back to use again next turn.",
+    tip: "Dashing a creature with a powerful 'enters the battlefield' or 'attacks' trigger means you get that trigger every turn you dash it.",
+  },
+
+  // ── ACTIVATED ABILITIES (continued) ──────────────────────────────────────
+  {
+    name: "Evoke",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Evoke [cost]: You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.",
+    description:
+      "Evoke lets you cast a creature cheaply just for its enters-the-battlefield effect. You pay the evoke cost (less than normal), the creature enters, triggers its ability, then is immediately sacrificed. You don't keep the creature — you're just paying for the ability.",
+    tip: "Evoke is most powerful on creatures with strong ETB effects. You're essentially paying for the trigger as a sorcery at a discount.",
+  },
+  {
+    name: "Unearth",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Unearth [cost]: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Activate only as a sorcery.",
+    description:
+      "Unearth brings a creature back from the graveyard temporarily. The creature enters with haste (can attack immediately), but at the end of the turn it's exiled permanently — you can't unearth the same creature again. A one-last-shot ability.",
+    tip: "Because the creature is exiled at end of turn anyway, sacrifice it before then to get extra value (death triggers, etc.).",
+  },
+  {
+    name: "Retrace",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Retrace: You may cast this card from your graveyard by discarding a land card in addition to paying its other costs.",
+    description:
+      "Retrace lets you cast a spell from your graveyard repeatedly by paying its normal cost plus discarding a land. As long as you have lands to discard, you can keep recasting the same spell. Great in decks that generate lots of lands.",
+    tip: "Retrace rewards having excess lands in hand — it turns land flooding into a bonus rather than a problem.",
+  },
+  {
+    name: "Rebound",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Rebound: If this spell was cast from your hand, instead of putting it into your graveyard as it resolves, exile it. At the beginning of your next upkeep, you may cast this card for free.",
+    description:
+      "Rebound gives a spell an automatic free second cast. When you cast a rebound card from hand, it goes to exile instead of the graveyard. At the start of your next upkeep, you can cast it again for free. Effectively doubles the impact of one-time effects.",
+    tip: "Rebound only works the first time (cast from hand). The free cast on upkeep doesn't trigger rebound again.",
+  },
+  {
+    name: "Jumpstart",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Jumpstart: You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.",
+    description:
+      "Jumpstart lets you recast a spell from the graveyard one more time by discarding any card as an additional cost. After it resolves via jumpstart, it's exiled — so you get exactly two casts total (once from hand, once from graveyard). A simple graveyard-value mechanic.",
+    tip: "Jumpstart is great for effects you want twice — removal, draw, or pump spells all benefit from a free second cast.",
+  },
+  {
+    name: "Blitz",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Blitz [cost]: If you cast this spell for its blitz cost, it gains haste and 'when this creature dies, draw a card,' and you sacrifice it at the beginning of the next end step.",
+    description:
+      "Blitz is a cheaper, temporary way to play a creature. Cast it for the blitz cost, get an immediate haste attacker, and draw a card when it dies (or is sacrificed at end of turn). Great for aggressive decks that want tempo.",
+    tip: "Unlike dash (which returns to hand), blitz creatures are sacrificed and draw a card. Better if you want the death trigger or don't need the creature later.",
+  },
+  {
+    name: "Level Up",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Level up [cost]: Put a level counter on this creature. Activate only as a sorcery.",
+    description:
+      "Level Up creatures start small but grow more powerful as you spend mana to add level counters over time. The card shows different power/toughness and abilities depending on how many level counters it has. A long-term investment that pays off after several turns.",
+    tip: "Level up creatures can be removal magnets — once your opponent sees how strong it becomes, they'll try to kill it before it levels up too high.",
+  },
+  {
+    name: "Echo",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Echo [cost]: At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.",
+    description:
+      "Echo is an upkeep tax. You cast a creature, and on your next upkeep you must pay the echo cost again or sacrifice it. The creature usually has a below-rate cost compared to its power — the echo cost is the 'installment payment.' If you can't or don't want to pay, you lose the creature.",
+    tip: "Think of echo like buying on credit — powerful now but you'll pay again later. Great if you needed the creature right away.",
+  },
+  {
+    name: "Cumulative Upkeep",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Cumulative upkeep [cost]: At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.",
+    description:
+      "Cumulative upkeep grows more expensive every turn. You put an age counter on the permanent each upkeep and pay the cost multiplied by the total counter count. Turn 1: pay 1. Turn 2: pay 2. Turn 3: pay 3. Eventually the cost becomes unaffordable and you sacrifice it. Mostly found in older sets.",
+    tip: "Cards with cumulative upkeep are usually very powerful for their initial cost — the idea is they're 'renting' a huge effect that becomes too expensive to maintain.",
+  },
+  {
+    name: "Improvise",
+    category: "Activated Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Improvise: Your artifacts can help cast this spell. Each artifact you tap while casting this spell pays for {1}.",
+    description:
+      "Improvise is like convoke for artifacts. When casting a spell with improvise, you can tap your artifacts to help pay for it — each tapped artifact reduces the generic mana cost by 1. Great in artifact-heavy decks that want to deploy big spells early.",
+    tip: "Improvise pairs well with cheap artifacts and artifact tokens (Treasure, Clue, Food) — they all contribute toward big spells.",
+  },
+
+  // ── TRIGGERED ABILITIES (continued) ──────────────────────────────────────
+  {
+    name: "Heroic",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Heroic — Whenever you cast a spell that targets this creature, [effect].",
+    description:
+      "Heroic triggers every time you cast a spell that targets the heroic creature — pump spells, Auras, protection effects, anything that aims at it. Each heroic creature has a unique effect when triggered. The Theros sets were built around targeting your own creatures to build powerful individual champions.",
+    tip: "Heroic only triggers on spells you cast — activated abilities that target the creature don't count.",
+  },
+  {
+    name: "Evolve",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.",
+    description:
+      "Evolve triggers when a stronger creature joins your team. If the new creature has higher power OR higher toughness than the evolving creature, it grows with a +1/+1 counter. As you keep adding bigger creatures, your evolving creatures keep getting stronger.",
+    tip: "Even creatures with just marginally higher stats trigger evolve. Build a curve of increasingly larger creatures to keep your evolve creatures growing every turn.",
+  },
+  {
+    name: "Renown",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Renown N: When this creature deals combat damage to a player, if it isn't renowned, put N +1/+1 counters on it and it becomes renowned.",
+    description:
+      "Renown triggers the first time a creature successfully deals combat damage to a player. It gets N +1/+1 counters and becomes 'renowned' — a permanent status tracked on the card. It only triggers once per creature, but the bonus is permanent.",
+    tip: "You must make sure the creature isn't blocked to get renown. Evasion abilities like flying, menace, or skulk pair well with renown.",
+  },
+  {
+    name: "Afflict",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Afflict N: Whenever this creature becomes blocked, defending player loses N life.",
+    description:
+      "Afflict triggers whenever the creature is blocked — regardless of what happens in combat afterward. The defending player loses N life just for blocking. This makes blocking an afflict creature costly: your opponent takes free damage even if they successfully kill it.",
+    tip: "Afflict punishes blocking. Against an afflict deck, you often have to choose between taking combat damage or taking afflict damage. It's lose-lose.",
+  },
+  {
+    name: "Exert",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Exert: You may exert this creature as it attacks. When you do, it doesn't untap during your next untap step, but it gains a bonus.",
+    description:
+      "Exerting a creature gives it a powerful bonus for an attack — extra damage, removal, card draw — but at the cost of skipping its untap next turn. It's an all-in burst of power that leaves the creature exhausted for a turn.",
+    tip: "Use exert when you need that extra damage right now. Don't exert if you'll need the creature to block next turn.",
+  },
+  {
+    name: "Fabricate",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Fabricate N: When this creature enters the battlefield, put N +1/+1 counters on it, or create N 1/1 colorless Servo artifact creature tokens.",
+    description:
+      "Fabricate gives you a choice when a creature enters the battlefield: either make it bigger (put +1/+1 counters on it) or create 1/1 Servo tokens instead. You decide how to use each fabricate point. The right choice depends on whether you want one strong threat or multiple bodies.",
+    tip: "Tokens are often better — they protect your main creature (blockers), trigger other effects, and can be sacrificed for value.",
+  },
+  {
+    name: "Afterlife",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Afterlife N: When this creature dies, create N 1/1 white and black Spirit creature tokens with flying.",
+    description:
+      "Afterlife triggers when the creature dies, creating flying Spirit tokens as compensation. Afterlife 1 leaves behind one 1/1 Spirit. Afterlife 2 leaves two. These tokens have flying, making them useful for blocking aerial threats or continuing to apply pressure.",
+    tip: "Afterlife makes your creatures hard to profitably trade with — killing a 3/3 with Afterlife 2 turns into two flying tokens still threatening the opponent.",
+  },
+  {
+    name: "Amass",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Amass N: Put N +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army creature token first.",
+    description:
+      "Amass builds up a single Zombie Army token over time. The first time you amass, a 0/0 token is created and immediately gets +1/+1 counters. Each subsequent amass adds more counters to the same Army, making it larger and larger. All your amass effects feed into one growing creature.",
+    tip: "The Army token keeps all its counters between turns — it's a long-term investment that can become enormous. Protect it well.",
+  },
+  {
+    name: "Exploit",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Exploit: When this creature enters the battlefield, you may sacrifice a creature.",
+    description:
+      "When an exploit creature enters, you may sacrifice another creature you control. If you do, the exploit creature gains an additional bonus. You're trading one creature for a stronger version of the exploit creature's effect.",
+    tip: "Sacrifice a creature that's already gotten its value — like an enters-the-battlefield creature — to power up the exploit ability without real loss.",
+  },
+  {
+    name: "Connive",
+    category: "Triggered Abilities",
+    type: "Keyword Ability",
+    reminder:
+      "Connive N: Draw N cards, then discard N cards. Put a +1/+1 counter on this creature for each nonland card discarded this way.",
+    description:
+      "Connive lets a creature filter your hand and grow at the same time. Draw N cards and discard N cards — for each nonland card you discard, the conniving creature gets a +1/+1 counter. You're improving your hand quality and potentially making the creature much larger.",
+    tip: "Discard cards you don't need or cards with flashback/madness/unearth that you can still use from the graveyard.",
+  },
+  {
+    name: "Revolt",
+    category: "Triggered Abilities",
+    type: "Ability Word",
+    reminder: "Revolt — [bonus effect if a permanent you controlled left the battlefield this turn].",
+    description:
+      "Revolt is an ability word that marks a bonus effect that applies if any permanent you controlled left the battlefield this turn — by dying, being sacrificed, being bounced back to hand, or any other way. Great with sacrifice synergies, fetch lands, and bounce spells.",
+    tip: "Even bouncing one of your own lands back to hand activates revolt. Sacrifice outlets make it easy to trigger.",
+  },
+  {
+    name: "Morbid",
+    category: "Triggered Abilities",
+    type: "Ability Word",
+    reminder: "Morbid — [bonus effect if a creature died this turn].",
+    description:
+      "Morbid is an ability word indicating a bonus if any creature died this turn — yours, your opponent's, or anyone's. Morbid cards usually get extra damage, stronger effects, or token creation when morbid is active.",
+    tip: "Your opponent's creatures dying counts for morbid too. Trading in combat or killing their creature sets up morbid for your next spell.",
+  },
+  {
+    name: "Delirium",
+    category: "Triggered Abilities",
+    type: "Ability Word",
+    reminder: "Delirium — [bonus effect if there are four or more card types among cards in your graveyard].",
+    description:
+      "Delirium activates when you have at least four different card types in your graveyard (creature, instant, sorcery, enchantment, artifact, land, planeswalker, etc.). Reaching delirium gives cards enhanced effects — better stats, stronger abilities, or both.",
+    tip: "Lands count toward delirium! Cycling, self-mill, and discard effects help fill your graveyard with multiple types quickly.",
+  },
+  {
+    name: "Threshold",
+    category: "Triggered Abilities",
+    type: "Ability Word",
+    reminder: "Threshold — [bonus effect if you have seven or more cards in your graveyard].",
+    description:
+      "Threshold is one of Magic's oldest ability words. Once you have seven or more cards in your graveyard, threshold cards gain a significant power boost — a creature might double in size, or a spell might have an enhanced effect. From the Odyssey block, which was the original graveyard-matters set.",
+    tip: "Threshold flips a switch permanently (as long as you keep 7+ cards in the graveyard). Mill yourself and use cantrips to hit threshold quickly.",
+  },
+  {
+    name: "Metalcraft",
+    category: "Triggered Abilities",
+    type: "Ability Word",
+    reminder: "Metalcraft — [bonus effect if you control three or more artifacts].",
+    description:
+      "Metalcraft activates when you control three or more artifacts. From the Scars of Mirrodin block (an artifact-themed world), metalcraft cards get enhanced effects once you've assembled enough artifact pieces.",
+    tip: "Artifact tokens (Treasure, Clue, Food, Servos) count toward metalcraft. You don't need powerful artifacts — just three of anything.",
+  },
+
+  // ── CREATURE ROLES (continued) ────────────────────────────────────────────
+  {
+    name: "Poisonous",
+    category: "Creature Roles",
+    type: "Keyword Ability",
+    reminder:
+      "Poisonous N: Whenever this creature deals combat damage to a player, that player gets N poison counters.",
+    description:
+      "Poisonous gives poison counters to a player whenever the creature deals combat damage to them. A player with 10 or more poison counters loses the game regardless of life total. Unlike infect, poisonous creatures deal normal damage AND give poison counters — a double threat.",
+    tip: "Poisonous is from the Lorwyn/Shadowmoor era and differs from infect — poisonous deals normal damage too. Infect creatures only deal damage as poison counters.",
+  },
+  {
+    name: "Annihilator",
+    category: "Creature Roles",
+    type: "Keyword Ability",
+    reminder:
+      "Annihilator N: Whenever this creature attacks, defending player sacrifices N permanents.",
+    description:
+      "Annihilator is one of the most devastating abilities in Magic. Every time an annihilator creature attacks, the defending player must sacrifice permanents — lands, creatures, anything. Annihilator 4 means sacrifice 4 permanents per attack. Used on the Eldrazi, ancient cosmic horror creatures from the Zendikar sets.",
+    tip: "There's almost no recovering from being hit by annihilator multiple turns in a row. Block it (or exile it) before it attacks a second time.",
+  },
+  {
+    name: "Banding",
+    category: "Creature Roles",
+    type: "Keyword Ability",
+    reminder:
+      "Banding: This creature can attack in a band with creatures that also have banding. As a defending player, you choose how combat damage is assigned to a banding attacker.",
+    description:
+      "Banding is one of Magic's oldest and most complex abilities. It lets creatures band together: the banding player controls how damage dealt to the band is distributed among the banded creatures. This is notoriously confusing and rarely seen today — it has not been printed on new cards since the mid-1990s. If you see it, just know it's a very old, defensive/combat-coordination ability.",
+    tip: "Banding is considered so confusing that even many experienced players don't fully understand it. Don't worry about learning it unless you specifically play with old cards.",
+  },
+
+  // ── MECHANICS (continued) ─────────────────────────────────────────────────
+  {
+    name: "Mutate",
+    category: "Mechanics",
+    type: "Keyword Ability",
+    reminder:
+      "Mutate [cost]: If you cast this spell for its mutate cost, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities of those under it.",
+    description:
+      "Mutate merges two creatures into one. Cast a mutate card on top of another creature you own (non-Human), and they fuse — the combined creature has the power/toughness and name of the top card, but all the abilities of every card in the stack. Stack several mutate cards together for a terrifying pile of abilities.",
+    tip: "If the merged creature dies, all the fused cards go to the graveyard separately. Exile effects remove everything.",
+  },
+  {
+    name: "Riot",
+    category: "Mechanics",
+    type: "Keyword Ability",
+    reminder:
+      "Riot: This creature enters the battlefield with your choice of a +1/+1 counter or haste.",
+    description:
+      "Riot gives you a simple choice when a creature enters: either it comes in with a +1/+1 counter (permanent boost) or it has haste (can attack this turn). The right pick depends on the situation — need to attack now? Take haste. Playing the long game? Take the counter.",
+    tip: "If you're losing the race, take haste. If you're ahead or the creature survives long-term, take the +1/+1 counter.",
+  },
+  {
+    name: "Populate",
+    category: "Mechanics",
+    type: "Keyword Action",
+    reminder:
+      "Populate: Create a token that's a copy of a creature token you control.",
+    description:
+      "Populate copies one of your existing creature tokens — the copied token is identical in every way (same type, power, toughness, abilities). If you have a powerful token like a 4/4 Angel, populate creates another one. If you have multiple token types, you choose which one to copy.",
+    tip: "Populate does nothing if you control no creature tokens. Build your board first, then populate to multiply.",
+  },
+  {
+    name: "Embalm",
+    category: "Mechanics",
+    type: "Keyword Ability",
+    reminder:
+      "Embalm [cost]: Exile this card from your graveyard: Create a token that's a copy of it, except it's white, has no mana cost, and is a Zombie in addition to its other types. Activate only as a sorcery.",
+    description:
+      "Embalm lets a creature return after death — but as a mummified Zombie token. You exile the card from your graveyard and pay the embalm cost to create an token copy that's now white and a Zombie. The token version is usually slightly weaker than the original but gives the card two uses.",
+    tip: "Embalm creatures essentially have two lives. Embalm is from the Amonkhet Egyptian-themed sets.",
+  },
+  {
+    name: "Eternalize",
+    category: "Mechanics",
+    type: "Keyword Ability",
+    reminder:
+      "Eternalize [cost]: Exile this card from your graveyard: Create a token that's a copy of it, except it's black, it's 4/4, has no mana cost, and is a Zombie in addition to its other types. Activate only as a sorcery.",
+    description:
+      "Like embalm, but the eternalized version is always a 4/4 black Zombie — it ignores the original creature's power and toughness. The abilities are retained but the stats are standardized at 4/4. Often a significant upgrade from the original creature.",
+    tip: "Eternalize from Hour of Devastation is usually better than embalm since it standardizes to 4/4, often buffing weaker original creatures.",
+  },
+  {
+    name: "Phasing",
+    category: "Mechanics",
+    type: "Keyword Ability",
+    reminder:
+      "Phasing: At the beginning of your untap step, if this permanent is phased in, it phases out; if it's phased out, it phases in. A phased-out permanent is treated as if it doesn't exist.",
+    description:
+      "Phasing makes a permanent alternate between phased in (on the battlefield) and phased out (temporarily nonexistent). A phased-out permanent can't be targeted, attacked, or affected by anything — it simply doesn't exist until it phases back in on your next untap step. Originally from Mirage block, it's returned in some modern sets.",
+    tip: "Phasing is also used on opponent's permanents as removal — 'phase out target creature' temporarily removes it harmlessly until their next turn.",
+  },
+
   // ── KEYWORD ACTIONS ───────────────────────────────────────────────────────
   {
     name: "Exile",
